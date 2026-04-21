@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Day 🎂</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- STORY -->
+<div id="story" class="screen active">
+  <div class="progress"></div>
+  <h1>Hey… 👀</h1>
+  <p>Aaj kuch special hai…</p>
+</div>
+
+<!-- REELS -->
+<div id="reels" class="screen">
+  <div class="reel active">
+    <h1>🎂 Happy Birthday rortu don 💗🎉</h1>
+  </div>
+
+  <div class="reel">
+    <img src="photo1.jpg">
+    <p>Tumhari smile vibe change kar deti hai 😊</p>
+  </div>
+
+  <div class="reel">
+    <img src="photo2.jpg">
+    <p>Simple ho… par special ho ✨</p>
+  </div>
+</div>
+
+<!-- CHAT -->
+<div id="chat" class="screen">
+  <div id="chatBox"></div>
+</div>
+
+<!-- FINAL -->
+<div id="final" class="screen">
+  <h1>🎁 Surprise Time 🎁</h1>
+  <button onclick="nextSurprise()">Tap to Unlock ✨</button>
+
+  <p id="surpriseText"></p>
+
+  <canvas id="confetti"></canvas>
+
+  <div class="connect">
+    <p>From Rotru Don 💗</p>
+    <p>Crafted by Alok Yadav ✨</p>
+
+    <a href="https://instagram.com/aalok_yadav_73" target="_blank">
+      <button>📱 Connect with Me</button>
+    </a>
+  </div>
+</div>
+
+<audio autoplay loop>
+  <source src="music.mp3" type="audio/mp3">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>
